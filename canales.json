@@ -1,0 +1,27 @@
+[
+  {
+    "imagen": "https://i.ibb.co/QFkyThW/Tlnovelas.jpg",
+    "enlace": "go:TLNOVELAS",
+    "textoBoton": "Reproducir"
+  },
+  {
+    "imagen": "https://i.ibb.co/QFkyThW/Tlnovelas.jpg",
+    "enlace": "go:TLNO2",
+    "textoBoton": "Ver Canal"
+  },
+  {
+    "imagen": "https://i.ibb.co/QFkyThW/Tlnovelas.jpg",
+    "enlace": "go:C247",
+    "textoBoton": "Canal 24/7"
+  },
+  {
+    "imagen": "https://i.ibb.co/QFkyThW/Tlnovelas.jpg",
+    "enlace": "go:repro",
+    "textoBoton": "Reproducir"
+  },
+  {
+    "imagen": "https://i.ibb.co/QFkyThW/Tlnovelas.jpg",
+    "enlace": "go:AP",
+    "textoBoton": "Apoyar"
+  }
+]
