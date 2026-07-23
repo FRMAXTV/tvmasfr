@@ -2,26 +2,31 @@
   {
     "imagen": "https://i.ibb.co/QFkyThW/Tlnovelas.jpg",
     "enlace": "go:TLNOVELAS",
-    "textoBoton": "Reproducir"
+    "textoBoton": "TL Novelas",
+    "categoria": "Premium"
   },
   {
-    "imagen": "https://i.ibb.co/QFkyThW/Tlnovelas.jpg",
-    "enlace": "go:TLNO2",
-    "textoBoton": "Ver Canal"
+    "imagen": "https://via.placeholder.com/300x150/ff0000/ffffff?text=Cine+Max",
+    "enlace": "go:CINEMAX",
+    "textoBoton": "Cine Max",
+    "categoria": "Entretenimiento"
+  },
+  {
+    "imagen": "https://via.placeholder.com/300x150/00ff00/000000?text=Cartoon",
+    "enlace": "go:CARTOON",
+    "textoBoton": "Cartoon Network",
+    "categoria": "Infantiles"
+  },
+  {
+    "imagen": "https://via.placeholder.com/300x150/0000ff/ffffff?text=Fox+Sports",
+    "enlace": "go:FOXSPORTS",
+    "textoBoton": "Fox Sports",
+    "categoria": "Deportivos"
   },
   {
     "imagen": "https://i.ibb.co/QFkyThW/Tlnovelas.jpg",
     "enlace": "go:C247",
-    "textoBoton": "Canal 24/7"
-  },
-  {
-    "imagen": "https://i.ibb.co/QFkyThW/Tlnovelas.jpg",
-    "enlace": "go:repro",
-    "textoBoton": "Reproducir"
-  },
-  {
-    "imagen": "https://i.ibb.co/QFkyThW/Tlnovelas.jpg",
-    "enlace": "go:AP",
-    "textoBoton": "Apoyar"
+    "textoBoton": "Canal 24/7",
+    "categoria": "24/7"
   }
 ]
